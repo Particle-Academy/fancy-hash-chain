@@ -1,0 +1,47 @@
+{
+    "name": "particle-academy/fancy-hash-chain",
+    "description": "Byte-stable canonical JSON and iterable SHA-256 hash-chain verification. Framework-free, with no runtime package dependencies.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "canonical-json",
+        "hash-chain",
+        "audit-trail",
+        "particle-academy"
+    ],
+    "homepage": "https://github.com/Particle-Academy/fancy-hash-chain",
+    "support": {
+        "issues": "https://github.com/Particle-Academy/fancy-hash-chain/issues",
+        "source": "https://github.com/Particle-Academy/fancy-hash-chain"
+    },
+    "authors": [
+        {
+            "name": "Particle Academy",
+            "homepage": "https://github.com/Particle-Academy"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "particle-academy/fancy-conformance": ">=0.68.0 <1.0",
+        "pestphp/pest": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "FancyHashChain\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "pest --fail-on-warning --fail-on-risky --fail-on-deprecation --fail-on-notice --fail-on-skipped"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
