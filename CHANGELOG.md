@@ -5,6 +5,8 @@ within a major version.
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-25
+
 ### Added
 
 - Dependency-free canonical JSON preserving the released signing byte format,
